@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emerald Digital Academy — Finance & Accounts Success Package</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header glass-panel">
+      <div class="brand-block">
+        <div class="brand-name" id="brandName">Emerald Digital Academy</div>
+        <div class="partner-name" id="partnerName">In Partnership with Team Catalyst</div>
+        <div class="creator-wrap"><div class="creator-name" id="creatorName">Created by Jacinta Njideka Ewuzie</div><div class="creator-email"><a href="mailto:jacintaewuzie@gmail.com">jacintaewuzie@gmail.com</a></div></div>
+      </div>
+      <div class="header-meta">
+        <div class="build-pill" id="globalBuildDate">Build Date: 18 July 2026</div>
+        <div class="cadre-pill" id="globalCadreLabel">Finance & Accounts Officers Build</div>
+      </div>
+    </header>
+
+    <main class="main-wrap">
+      <section class="screen active" id="gateScreen">
+        <div class="center-wrap">
+          <div class="gate-card glass-panel">
+            <div class="screen-kicker">Directorate Success Package</div>
+            <h1 class="screen-title">Premium Access Gate</h1>
+            <p class="screen-text">Enter your access password to continue.</p>
+            <div class="stack-meta">
+              <div class="meta-chip" id="gateBuildDate">Build Date: 18 July 2026</div>
+              <div class="meta-chip" id="gateCadreLabel">Finance & Accounts Officers</div>
+            </div>
+            <label class="field-label" for="passwordInput">Password</label>
+            <input class="text-input" id="passwordInput" type="password" placeholder="Enter password" autocomplete="current-password" />
+            <button class="btn btn-primary btn-block" id="continueButton">Continue</button>
+            <p class="neutral-note" id="gateMessage">Authorized access only.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="dashboardScreen">
+        <div class="screen-shell">
+          <div class="hero-panel glass-panel">
+            <div>
+              <div class="screen-kicker">Finance & Accounts Cadre Build</div>
+              <h2 class="screen-title">Dashboard</h2>
+              <p class="screen-text">Choose a training track, take a timed mock, or review your performance.</p>
+            </div>
+            <div class="stack-meta">
+              <div class="meta-chip" id="dashboardBuildDate">Build Date: 18 July 2026</div>
+              <div class="meta-chip" id="dashboardAccessBadge">Access Active</div>
+            </div>
+          </div>
+
+          <div class="mode-grid">
+            <button class="mode-card glass-panel" data-open="training">
+              <div class="mode-title">Training Mode</div>
+              <div class="mode-subtitle">PSR, FR, Mixed Core, Finance & Accounts</div>
+            </button>
+            <button class="mode-card glass-panel" data-open="mock">
+              <div class="mode-title">Mock Exam</div>
+              <div class="mode-subtitle">100 Questions • 60 Minutes</div>
+            </button>
+            <button class="mode-card glass-panel" data-open="review">
+              <div class="mode-title">Performance Review</div>
+              <div class="mode-subtitle">Latest result and attempt history</div>
+            </button>
+          </div>
+
+          <div class="resume-row" id="resumeRow"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="trainingSetupScreen">
+        <div class="screen-shell">
+          <div class="section-header glass-panel">
+            <div>
+              <div class="screen-kicker">Training Mode</div>
+              <h2 class="screen-title">Choose a training track</h2>
+            </div>
+            <div class="stack-meta">
+              <div class="meta-chip" id="trainingBuildDate">Build Date: 18 July 2026</div>
+            </div>
+          </div>
+
+          <div class="training-grid">
+            <button class="track-card glass-panel active" data-subject="psr">
+              <div class="track-title">PSR Training</div>
+              <div class="track-count" id="countPsr">300 Questions</div>
+            </button>
+            <button class="track-card glass-panel" data-subject="fr">
+              <div class="track-title">FR Training</div>
+              <div class="track-count" id="countFr">300 Questions</div>
+            </button>
+            <button class="track-card glass-panel" data-subject="mixed">
+              <div class="track-title">Mixed Core Training</div>
+              <div class="track-count" id="countMixed">300 Questions</div>
+            </button>
+            <button class="track-card glass-panel" data-subject="cadre">
+              <div class="track-title">Finance & Accounts Training</div>
+              <div class="track-count" id="countCadre">300 Questions</div>
+            </button>
+          </div>
+
+          <div class="training-config glass-panel">
+            <div class="config-note">Training is untimed. Questions and options are shuffled safely in Random mode, and explanations remain attached to every question.</div>
+
+            <div class="guide-panel">
+              <div class="guide-title">Training guide</div>
+              <ul class="guide-list">
+                <li>Select one training track: PSR, FR, Mixed Core, or Finance & Accounts.</li>
+                <li>Choose Random or Sequential order, then select how many questions you want.</li>
+                <li>Tap Start Training to begin. There is no countdown timer in Training Mode.</li>
+                <li>Use the right-side palette to jump to any question quickly.</li>
+                <li>Use Previous, Next, and Flag / Unflag beneath the question card.</li>
+                <li>After you answer, instant feedback, explanation, and reference remain available.</li>
+                <li>You can Continue, Retry Incorrect, Retry Flagged, or Finish Training at any time.</li>
+              </ul>
+            </div>
+
+            <div class="config-group">
+              <div class="config-label">Question Order</div>
+              <div class="segmented">
+                <button class="seg-btn active" data-order="random">Random</button>
+                <button class="seg-btn" data-order="sequential">Sequential</button>
+              </div>
+            </div>
+
+            <div class="config-group">
+              <div class="config-label">Question Count</div>
+              <div class="count-grid" id="trainingCountGrid"></div>
+            </div>
+
+            <div class="action-row">
+              <button class="btn btn-primary" id="startTrainingButton">Start Training</button>
+              <button class="btn btn-secondary" id="continueTrainingButton">Continue Previous Session</button>
+              <button class="btn btn-secondary" id="retryWrongButton">Retry Incorrect Questions</button>
+              <button class="btn btn-secondary" id="retryFlaggedButton">Retry Flagged Questions</button>
+              <button class="btn btn-ghost" id="backToDashboardFromTraining">Back</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="instructionsScreen">
+        <div class="center-wrap">
+          <div class="instructions-card glass-panel">
+            <div class="screen-kicker">Mock Exam</div>
+            <h2 class="screen-title">Instructions</h2>
+            <div class="guide-panel">
+              <div class="guide-title">How to navigate the mock exam</div>
+              <ul class="guide-list">
+                <li>Read the full instructions first. The timer does not start on this page.</li>
+                <li>Click Start Examination only when you are ready. That click starts the 60-minute timer.</li>
+                <li>Select one answer for each question. Options are randomized, but scoring remains accurate.</li>
+                <li>Use Previous and Next to move through the paper, and use Flag / Unflag to mark any question for review.</li>
+                <li>Use the numbered palette on the right to jump directly to any question.</li>
+                <li>Deep Green means answered, Deep Blue means current, Deep Yellow means flagged or visited, and Grey means unanswered.</li>
+                <li>Use Submit when you are done. The exam will also auto-submit immediately at 00:00.</li>
+                <li>Keep your device powered and your browser open throughout the examination.</li>
+              </ul>
+            </div>
+            <div class="stack-meta">
+              <div class="meta-chip" id="instructionBuildDate">Build Date: 18 July 2026</div>
+              <div class="meta-chip">100 Questions • 60 Minutes</div>
+            </div>
+            <div class="action-row center-actions">
+              <button class="btn btn-primary" id="startMockButton">Start Examination</button>
+              <button class="btn btn-ghost" id="backToDashboardFromInstructions">Back</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="sessionScreen">
+        <div class="session-topbar glass-panel">
+          <div>
+            <div class="screen-kicker" id="sessionModeLabel">Training Mode</div>
+            <div class="session-progress" id="sessionProgressText">Question 1 of 10</div>
+          </div>
+          <div class="session-top-actions">
+            <div class="timer-pill" id="timerPill">60:00</div>
+            <button class="btn btn-danger" id="submitSessionButton">Submit</button>
+          </div>
+        </div>
+
+        <div class="exam-layout">
+          <div class="exam-main">
+            <article class="question-card glass-panel gradient-0" id="questionCard">
+              <div class="question-meta">
+                <span class="question-badge" id="questionSubjectBadge">PSR</span>
+                <span class="question-badge subtle" id="questionTopicBadge">Practice</span>
+              </div>
+              <h3 class="question-text" id="questionText"></h3>
+              <div class="options-list" id="optionsList"></div>
+              <div class="feedback-panel" id="feedbackPanel"></div>
+            </article>
+
+            <div class="nav-strip glass-panel">
+              <button class="btn btn-secondary" id="prevButton">Previous</button>
+              <button class="btn btn-warning" id="flagButton">Flag</button>
+              <button class="btn btn-primary" id="nextButton">Next</button>
+            </div>
+          </div>
+
+          <aside class="palette-rail glass-panel">
+            <div class="palette-title">Questions</div>
+            <div class="palette-grid" id="paletteGrid"></div>
+            <div class="palette-legend">
+              <div class="legend-item"><span class="legend-dot current"></span>Current</div>
+              <div class="legend-item"><span class="legend-dot answered"></span>Answered</div>
+              <div class="legend-item"><span class="legend-dot flagged"></span>Flagged</div>
+              <div class="legend-item"><span class="legend-dot unanswered"></span>Unanswered</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="screen" id="reviewScreen">
+        <div class="screen-shell">
+          <div class="review-hero glass-panel">
+            <div>
+              <div class="screen-kicker" id="reviewModeLabel">Performance Review</div>
+              <h2 class="screen-title">Review</h2>
+              <p class="screen-text" id="reviewSummaryText">Your results are ready.</p>
+            </div>
+            <div class="review-hero-actions action-row">
+              <button class="btn review-hero-dashboard-btn" id="reviewHeroDashboardButton">Return to Dashboard</button>
+              <div class="stack-meta">
+                <div class="meta-chip" id="reviewBuildDate">Build Date: 18 July 2026</div>
+                <div class="meta-chip" id="reviewCadreLabel">Finance & Accounts Officers</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-grid" id="summaryGrid"></div>
+
+          <div class="breakdown-panel glass-panel">
+            <div class="breakdown-title">Subject Breakdown</div>
+            <div class="breakdown-grid" id="breakdownGrid"></div>
+          </div>
+
+          <div class="strength-row glass-panel">
+            <div class="strength-card">
+              <div class="breakdown-title">Strength Areas</div>
+              <div class="detail-text" id="strengthAreas">Not enough data yet.</div>
+            </div>
+            <div class="strength-card">
+              <div class="breakdown-title">Weak Areas</div>
+              <div class="detail-text" id="weakAreas">Not enough data yet.</div>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-primary" id="retakeButton">Retake / Restart</button>
+            <button class="btn btn-secondary" id="reviewToDashboardButton">Return to Dashboard</button>
+          </div>
+
+          <div class="review-list" id="reviewList"></div>
+
+          <div class="action-row review-bottom-actions" id="reviewBottomActions">
+            <button class="btn btn-primary" id="retakeButtonBottom">Retake / Restart</button>
+            <button class="btn btn-secondary" id="reviewToDashboardButtonBottom">Return to Dashboard</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="question-bank.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
